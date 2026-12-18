@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>education on Awesome resources for Hardware Description</title>
+    <link>https://hdl.github.io/awesome/tags/education/</link>
+    <description>Recent content in education on Awesome resources for Hardware Description</description>
+    <generator>Hugo -- gohugo.io</generator><atom:link href="https://hdl.github.io/awesome/tags/education/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>LeetVari</title>
+      <link>https://hdl.github.io/awesome/items/leetvari/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      
+      <guid>https://hdl.github.io/awesome/items/leetvari/</guid>
+      <description>&lt;p&gt;&lt;em&gt;&amp;ldquo;LeetVari is a practice platform for Verilog RTL design: 100 problems across 10 tracks, from combinational logic and FSMs to clock domain crossing, bus protocols, RISC-V datapaths, caches and accelerators. Each submission is compiled and simulated with Icarus Verilog against a hidden testbench, then synthesized with Yosys to report cell and wire counts.&amp;quot;&lt;/em&gt;&lt;/p&gt;</description>
+    </item>
+    
+  </channel>
+</rss>
