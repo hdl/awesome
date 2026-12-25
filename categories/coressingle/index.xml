@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Cores:Single on Awesome resources for Hardware Description</title>
+    <link>https://hdl.github.io/awesome/categories/coressingle/</link>
+    <description>Recent content in Cores:Single on Awesome resources for Hardware Description</description>
+    <generator>Hugo -- gohugo.io</generator><atom:link href="https://hdl.github.io/awesome/categories/coressingle/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>aRVern</title>
+      <link>https://hdl.github.io/awesome/items/arvern/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      
+      <guid>https://hdl.github.io/awesome/items/arvern/</guid>
+      <description>&lt;p&gt;&lt;em&gt;&amp;ldquo;aRVern is a small, configurable 32-bit RISC-V core written in plain Verilog-2001, so it goes through any simulator or synthesis tool without SystemVerilog support. It has an AHB-Lite bus, RISC-V Debug 1.0, PMP and user/supervisor modes, and passes the RISC-V architecture tests. Example SoCs run it on the Tang Console 138K and DE0-Nano-SoC boards, including a port of Doom.&amp;quot;&lt;/em&gt;&lt;/p&gt;</description>
+    </item>
+    
+    <item>
+      <title>Belenos</title>
+      <link>https://hdl.github.io/awesome/items/belenos/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      
+      <guid>https://hdl.github.io/awesome/items/belenos/</guid>
+      <description>&lt;p&gt;&lt;em&gt;&amp;ldquo;Belenos is a 32-bit frame-buffer graphics controller with a parameterizable 2D GPU. It drives small SPI or 8080 panels, parallel RGB panels and HDMI with audio, and comes with a bare-metal C driver and an LVGL display driver.&amp;quot;&lt;/em&gt;&lt;/p&gt;</description>
+    </item>
+    
+  </channel>
+</rss>
