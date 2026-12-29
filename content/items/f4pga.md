@@ -17,7 +17,7 @@ talk: 231
 
 <!--more-->
 
-- [f4pga-arch-defs: F4PGA Architecture Definitions + Tooling (Xilinx 7 Series, QuickLogic)](https://github.com/SymbiFlow/f4pga-arch-defs)
+- [f4pga-arch-defs: F4PGA Architecture Definitions + Tooling (Xilinx 7 Series, QuickLogic)](https://github.com/f4pga/f4pga-arch-defs)
 - [yosys-f4pga-plugins: plugins for Yosys developed as part of the F4PGA project](https://github.com/chipsalliance/yosys-f4pga-plugins)
 - [sphinxcontrib-hdl-diagrams: Sphinx Extension which generates various types of diagrams from HDL code](https://github.com/SymbiFlow/sphinxcontrib-hdl-diagrams)
 - [f4pga-bitstream-viewer: tool for graphically viewing FPGA bitstream files and their connection to FASM features](https://github.com/chipsalliance/f4pga-bitstream-viewer)

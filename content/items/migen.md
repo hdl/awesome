@@ -31,7 +31,7 @@ talk: 165
 nMigen is *"A refreshed Python toolbox for building complex digital hardware"*, which first commit dates at late 2018.
 
 {{< note >}}
-There is a dispute between M-Labs and whitequark about the _ownership_ of the brand nMigen. Most of the codebase of nMigen was written by whitequark and the upstream is [nmigen/nmigen](https://github.com/nmigen/nmigen). However, there is a fork in [m-labs/nmigen](https://github.com/m-labs/nmigen) and M-Labs claims the brand as being based on Migen (see [nmigen.org](https://nmigen.org/)).
+There is a dispute between M-Labs and whitequark about the _ownership_ of the brand nMigen. Most of the codebase of nMigen was written by whitequark and the upstream is [nmigen/nmigen](https://github.com/amaranth-lang/amaranth). However, there is a fork in [m-labs/nmigen](https://github.com/m-labs/nmigen) and M-Labs claims the brand as being based on Migen (see [nmigen.org](https://nmigen.org/)).
 {{< /note >}}
 
 {{< note >}}

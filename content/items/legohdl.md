@@ -4,8 +4,8 @@ description: The package manager and development tool for Hardware Description L
 authors:
   - Chase Ruskin
 links:
-  gh: c-rus/legoHDL
-  docs: https://c-rus.github.io/legoHDL
+  gh: chaseruskin/legoHDL
+  docs: https://chaseruskin.github.io/legoHDL
 tags: []
 active:
   from: 2021

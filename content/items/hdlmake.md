@@ -4,7 +4,7 @@ description: "A tool designed to help FPGA designers to manage and share their H
 authors:
   - CERN
 links:
-  web: https://ohwr.org/project/hdl-make
+  web: https://gitlab.com/ohwr/project/hdl-make
   docs: https://hdlmake.readthedocs.io/en/master
 categories: [
   "Tools",

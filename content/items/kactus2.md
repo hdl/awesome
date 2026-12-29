@@ -4,7 +4,6 @@ description: "A graphical EDA tool based on the IP-XACT standard"
 links:
   gh: kactus2/kactus2dev
   web: https://research.tuni.fi/system-on-chip/tools/
-  web: http://funbase.cs.tut.fi/
 categories:
   - "Tools:Intermediate Representation"
 licenses:

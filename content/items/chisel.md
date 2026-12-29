@@ -4,7 +4,7 @@ description: A hardware design language that facilitates advanced circuit genera
 authors:
   - "UC Berkeley"
 links:
-  gh: chipsalliance/chisel3
+  gh: chipsalliance/chisel
   web: https://www.chisel-lang.org/
   docs: https://www.chisel-lang.org/api/latest
 categories: [

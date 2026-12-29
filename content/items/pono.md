@@ -3,7 +3,7 @@ title: Pono
 description: An SMT-based model checker built on smt-switch.
 authors: []
 links:
-  gh: upscale-project/pono
+  gh: stanford-centaur/pono
 tags: [
   "verification",
   "formal",

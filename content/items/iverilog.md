@@ -4,7 +4,7 @@ description: "Verilog simulation and synthesis tool"
 authors:
   - "Stephen Williams"
 links:
-  web: http://iverilog.icarus.com
+  web: https://steveicarus.github.io/iverilog/
   gh: steveicarus/iverilog
 categories: [
   "Tools",

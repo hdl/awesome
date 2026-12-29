@@ -7,7 +7,7 @@ authors:
   - Bryan Morris 
 links:
   gh: svunit/svunit
-  docs: http://agilesoc.com/open-source-projects/svunit
+  docs: https://docs.svunit.org/en/latest/
 categories: [
   "Frameworks",
   "Frameworks:Verification"

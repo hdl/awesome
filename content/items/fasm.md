@@ -3,7 +3,7 @@ title: FASM
 description: FPGA Assembly (FASM) Parser and Generator
 authors: []
 links:
-  gh: SymbiFlow/fasm
+  gh: chipsalliance/fasm
 tags: []
 talk: 142
 ---
