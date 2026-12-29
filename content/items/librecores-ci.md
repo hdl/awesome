@@ -4,7 +4,7 @@ description: "Continuous Integration of projects being hosted on LibreCores"
 authors:
   - "FOSSi Foundation"
 links:
-  web: "https://www.librecores.org/static/librecores-ci"
+  gh: librecores/librecores-ci-jenkins-server
 tags: [
   "ci",
   "librecores",

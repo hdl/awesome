@@ -3,8 +3,8 @@ title: "Pile of Cores Library (PoC)"
 description: "A library of free, open-source and platform independent IP cores"
 authors: []
 links:
-  gh: VLSI-EDA/PoC
-  docs: https://poc-library.readthedocs.io/en/latest
+  gh: VHDL/PoC
+  docs: https://vhdl.github.io/PoC/
 categories: [
   "Cores",
   "Cores:Library"

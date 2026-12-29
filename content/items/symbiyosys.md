@@ -5,7 +5,7 @@ authors:
   - Claire Xenia Wolf
 links:
   web: https://symbiyosys.rtfd.io
-  gh: YosysHQ/SymbiYosys
+  gh: YosysHQ/sby
 tags: [
   "verification",
   "formal",

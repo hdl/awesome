@@ -4,7 +4,7 @@ description: "Intermediate language and infrastructure for Hardware Accelerator 
 links:
   web: https://capra.cs.cornell.edu/calyx
   docs: https://capra.cs.cornell.edu/docs/calyx/
-  gh: cucapra/calyx
+  gh: calyxir/calyx
 categories: [
   "Tools:Intermediate Representation",
 ]

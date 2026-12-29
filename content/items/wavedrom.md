@@ -3,7 +3,7 @@ title: "wavedrom"
 description: "Javascript wave graph visualizer for documentations and sim"
 authors: []
 links:
-  gh: drom/wavedrom
+  gh: wavedrom/wavedrom
 tags: [
   "vcd",
   "documentation",

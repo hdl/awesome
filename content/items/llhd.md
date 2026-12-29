@@ -3,7 +3,6 @@ title: Low Level Hardware Description (LLHD)
 description: "A foundation for building hardware design tools"
 links:
   gh: fabianschuiki/llhd
-  web: http://www.llhd.io/
 categories:
   - "Tools:Intermediate Representation"
 licenses:
