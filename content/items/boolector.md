@@ -4,10 +4,18 @@ description: A Satisfiability Modulo Theories (SMT) solver for the theories of f
 authors: []
 links:
   web: https://boolector.github.io/
-tags: []
+  gh: Boolector/boolector
+  docs: https://boolector.github.io/docs/
+categories: [
+  "Tools:Verification"
+]
+tags: [
+  "formal",
+  "smt",
+]
 talk: 160
 ---
 
-This is a long description...
-<!--more-->
-... about Boolector.
+Boolector reads SMT-LIB and has C and Python APIs. It comes with BtorMC, a model checker for designs in the BTOR2 format.
+[SymbiYosys]({{< ref "/items/symbiyosys" >}} "SymbiYosys") can use both, as `smtbmc boolector` and `btor btormc`. The
+repository of Boolector is archived, and its successor is [Bitwuzla](https://bitwuzla.github.io/).
