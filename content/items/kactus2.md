@@ -13,6 +13,9 @@ active:
 talk: 194
 ---
 
-This is a long description...
-<!--more-->
-... about Kactus2.
+Kactus2 is used to package IP cores as IP-XACT components and to connect them into hierarchical designs, including memory maps
+and address spaces. Generator plugins write the HDL that wires the components together. It supports the 2014 and 2022 versions of
+IEEE 1685, and existing IP can be imported.
+
+It does not generate behavioral logic, and it does not do synthesis or simulation. Example components are in the
+[IP-XACT example library](https://github.com/kactus2/ipxactexamplelib).
