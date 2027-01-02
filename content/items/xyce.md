@@ -4,10 +4,14 @@ description: An open source, SPICE-compatible, high-performance analog circuit s
 authors: []
 links:
   web: https://xyce.sandia.gov/
+  gh: Xyce/Xyce
+  docs: https://xyce.sandia.gov/documentation-tutorials/
+categories: [
+  "Tools:Simulators"
+]
 tags: []
 talk: 109
 ---
 
-This is a long description...
-<!--more-->
-... about Xyce.
+Xyce runs the usual SPICE analyses (DC, transient, AC and noise), and also harmonic balance and sensitivity analysis. Custom
+device models can be added in Verilog-A. It can be compiled to run in parallel, for circuits with millions of devices.
