@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>smt on Awesome resources for Hardware Description</title>
+    <link>https://hdl.github.io/awesome/tags/smt/</link>
+    <description>Recent content in smt on Awesome resources for Hardware Description</description>
+    <generator>Hugo -- gohugo.io</generator><atom:link href="https://hdl.github.io/awesome/tags/smt/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Boolector</title>
+      <link>https://hdl.github.io/awesome/items/boolector/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      
+      <guid>https://hdl.github.io/awesome/items/boolector/</guid>
+      <description>Boolector reads SMT-LIB and has C and Python APIs. It comes with BtorMC, a model checker for designs in the BTOR2 format. SymbiYosys can use both, as smtbmc boolector and btor btormc. The repository of Boolector is archived, and its successor is Bitwuzla.</description>
+    </item>
+    
+    <item>
+      <title>Cooperating Validity Checker (CVC)</title>
+      <link>https://hdl.github.io/awesome/items/cvc/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      
+      <guid>https://hdl.github.io/awesome/items/cvc/</guid>
+      <description>cvc5 succeeds CVC4. It can be used as a stand-alone tool or as a library, with APIs for C++, Python and Java among others. Besides solving SMT problems, it can synthesize functions from a specification (SyGuS).</description>
+    </item>
+    
+    <item>
+      <title>Yices 2</title>
+      <link>https://hdl.github.io/awesome/items/yices2/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      
+      <guid>https://hdl.github.io/awesome/items/yices2/</guid>
+      <description>Yices 2 is developed at SRI International. It reads SMT-LIB and its own input language, and has a C API with bindings for Java, Python, Go and OCaml. It is the default solver of the smtbmc engine in SymbiYosys.</description>
+    </item>
+    
+    <item>
+      <title>Z3</title>
+      <link>https://hdl.github.io/awesome/items/z3/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      
+      <guid>https://hdl.github.io/awesome/items/z3/</guid>
+      <description>Z3 reads SMT-LIB and has APIs for C, C++, Python, Java, .NET and OCaml, among others. The online guide has examples that run in the browser. Z3 is one of the solvers that SymbiYosys can use.</description>
+    </item>
+    
+  </channel>
+</rss>

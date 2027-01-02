@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>karnaugh-map on Awesome resources for Hardware Description</title>
+    <link>https://hdl.github.io/awesome/tags/karnaugh-map/</link>
+    <description>Recent content in karnaugh-map on Awesome resources for Hardware Description</description>
+    <generator>Hugo -- gohugo.io</generator><atom:link href="https://hdl.github.io/awesome/tags/karnaugh-map/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>GateMeld</title>
+      <link>https://hdl.github.io/awesome/items/gatemeld/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      
+      <guid>https://hdl.github.io/awesome/items/gatemeld/</guid>
+      <description>&lt;p&gt;&lt;em&gt;&amp;ldquo;GateMeld is a zero-login browser and offline-capable PWA digital logic simulator featuring IEEE/ANSI gates, edge-triggered flip-flops, 4/8/16-bit buses, custom ICs, a 2-5 variable Quine-McCluskey K-Map minimizer, 40 self-checking challenges, and 9-language code &amp;amp; Verilog/SystemVerilog/VHDL testbench export.&amp;quot;&lt;/em&gt;&lt;/p&gt;</description>
+    </item>
+    
+  </channel>
+</rss>

@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Tools:Bitgen on Awesome resources for Hardware Description</title>
+    <link>https://hdl.github.io/awesome/categories/toolsbitgen/</link>
+    <description>Recent content in Tools:Bitgen on Awesome resources for Hardware Description</description>
+    <generator>Hugo -- gohugo.io</generator><atom:link href="https://hdl.github.io/awesome/categories/toolsbitgen/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>icestorm</title>
+      <link>https://hdl.github.io/awesome/items/icestorm/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      
+      <guid>https://hdl.github.io/awesome/items/icestorm/</guid>
+      <description>Project IceStorm documents the bitstream format of Lattice iCE40 FPGAs, and provides simple tools for analyzing and creating bitstream files.
+nextpnr uses it for iCE40 devices.</description>
+    </item>
+    
+    <item>
+      <title>mistral</title>
+      <link>https://hdl.github.io/awesome/items/mistral/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      
+      <guid>https://hdl.github.io/awesome/items/mistral/</guid>
+      <description>Mistral is a C++ library and a command line tool, mistral-cv, to compile and decompile Cyclone V bitstreams. The experimental Cyclone V support of nextpnr is built on it.</description>
+    </item>
+    
+    <item>
+      <title>Project Apicula</title>
+      <link>https://hdl.github.io/awesome/items/apicula/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      
+      <guid>https://hdl.github.io/awesome/items/apicula/</guid>
+      <description>Project Apicula uses a combination of fuzzing and parsing of the vendor data files to find the meaning of all the bits in the bitstream.
+Its Python tool gowin_pack turns the output of nextpnr into a bitstream, and gowin_unpack converts a bitstream back to Verilog. nextpnr uses it for Gowin LittleBee and Aurora V devices.</description>
+    </item>
+    
+    <item>
+      <title>Project Bureau</title>
+      <link>https://hdl.github.io/awesome/items/prjbureau/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      
+      <guid>https://hdl.github.io/awesome/items/prjbureau/</guid>
+      <description>Project Bureau covers the ATF1502, ATF1504 and ATF1508, a CPLD family with true 5 V outputs. Besides the documentation and the device database, it has Python tools to edit the fuses in a JED file and to convert between JED and SVF.</description>
+    </item>
+    
+    <item>
+      <title>Project Oxide</title>
+      <link>https://hdl.github.io/awesome/items/prjoxide/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      
+      <guid>https://hdl.github.io/awesome/items/prjoxide/</guid>
+      <description>Project Oxide documents the Lattice Nexus devices. Its command line tool prjoxide packs and unpacks bitstreams, and nextpnr uses it for these devices.</description>
+    </item>
+    
+    <item>
+      <title>Project Trellis</title>
+      <link>https://hdl.github.io/awesome/items/prjtrellis/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      
+      <guid>https://hdl.github.io/awesome/items/prjtrellis/</guid>
+      <description>Project Trellis provides the device database and the tools for creating bitstreams for ECP5 FPGAs. With Yosys for Verilog synthesis and nextpnr for place and route, it enables a fully open source flow.</description>
+    </item>
+    
+    <item>
+      <title>Project U-Ray</title>
+      <link>https://hdl.github.io/awesome/items/prjuray/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      
+      <guid>https://hdl.github.io/awesome/items/prjuray/</guid>
+      <description>Project U-Ray builds on what was learned in Project X-Ray and Project Trellis. The repository has the fuzzers, and scripts to convert between bitstreams and FASM. The last commit is from February 2022.</description>
+    </item>
+    
+    <item>
+      <title>Project X-Ray</title>
+      <link>https://hdl.github.io/awesome/items/prjxray/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      
+      <guid>https://hdl.github.io/awesome/items/prjxray/</guid>
+      <description>Project X-Ray finds the meaning of the bits by running many designs through Vivado and comparing the bitstreams. The result is a database, and there are tools to convert between bitstreams and FASM. F4PGA uses it for 7-series devices, and so does the experimental 7-series support of nextpnr.</description>
+    </item>
+    
+  </channel>
+</rss>

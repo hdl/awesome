@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Tools:Programmers on Awesome resources for Hardware Description</title>
+    <link>https://hdl.github.io/awesome/categories/toolsprogrammers/</link>
+    <description>Recent content in Tools:Programmers on Awesome resources for Hardware Description</description>
+    <generator>Hugo -- gohugo.io</generator><atom:link href="https://hdl.github.io/awesome/categories/toolsprogrammers/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Device Firmware Upgrade Utilities (dfu-util)</title>
+      <link>https://hdl.github.io/awesome/items/dfu-util/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      
+      <guid>https://hdl.github.io/awesome/items/dfu-util/</guid>
+      <description>dfu-util downloads firmware to devices connected over USB, or uploads firmware from them, if they support the DFU protocol. It also supports the DfuSe extension from ST, which the built-in bootloader of several STM32 families uses.</description>
+    </item>
+    
+    <item>
+      <title>ecpprog</title>
+      <link>https://hdl.github.io/awesome/items/ecpprog/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      
+      <guid>https://hdl.github.io/awesome/items/ecpprog/</guid>
+      <description>ecpprog drives JTAG probes based on the FTDI FT232H, FT2232H and FT4232H, to program Lattice ECP5 and Nexus FPGAs. It writes a bitstream or other data to the SPI flash through the JTAG link of the FPGA, and can read the IDCODE and the status register of the device.</description>
+    </item>
+    
+    <item>
+      <title>fujprog</title>
+      <link>https://hdl.github.io/awesome/items/fujprog/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      
+      <guid>https://hdl.github.io/awesome/items/fujprog/</guid>
+      <description>fujprog loads a bitstream into the SRAM of the FPGA on a ULX2S or ULX3S board, or writes it to the flash. It accepts SVF, IMG, BIT and JED files, and can convert a bitstream to SVF.
+It runs on Linux, Windows, macOS and FreeBSD.</description>
+    </item>
+    
+    <item>
+      <title>icesprog</title>
+      <link>https://hdl.github.io/awesome/items/icesprog/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      
+      <guid>https://hdl.github.io/awesome/items/icesprog/</guid>
+      <description>icesprog is the command line tool for iCELink, the debugger on the iCESugar boards. It writes the flash of the iCESugar, the iCESugar-nano (both with a Lattice iCE40) and the iCESugar-pro (with an ECP5).
+On the iCESugar-pro it also selects the JTAG interface, and on the iCESugar-nano the clock.</description>
+    </item>
+    
+    <item>
+      <title>openFPGALoader</title>
+      <link>https://hdl.github.io/awesome/items/openfpgaloader/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      
+      <guid>https://hdl.github.io/awesome/items/openfpgaloader/</guid>
+      <description>openFPGALoader loads a bitstream into the SRAM of an FPGA or writes it to the flash. It works with many boards, cables and FPGAs from Xilinx, Altera/Intel, Lattice, Gowin, Efinix, Anlogic and Cologne Chip, on Linux, Windows, macOS and OpenBSD.
+The documentation has compatibility lists for FPGAs, boards and cables.</description>
+    </item>
+    
+    <item>
+      <title>OpenOCD</title>
+      <link>https://hdl.github.io/awesome/items/openocd/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      
+      <guid>https://hdl.github.io/awesome/items/openocd/</guid>
+      <description>OpenOCD provides on-chip programming and debugging through JTAG interfaces. It plays back SVF and XSVF files for boundary scan and for programming FPGAs and CPLDs, and has drivers for several types of flash.
+For debugging embedded processors, such as ARM and MIPS, it includes a GDB server.</description>
+    </item>
+    
+  </channel>
+</rss>

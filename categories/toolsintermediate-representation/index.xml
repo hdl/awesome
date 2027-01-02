@@ -1,0 +1,94 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Tools:Intermediate Representation on Awesome resources for Hardware Description</title>
+    <link>https://hdl.github.io/awesome/categories/toolsintermediate-representation/</link>
+    <description>Recent content in Tools:Intermediate Representation on Awesome resources for Hardware Description</description>
+    <generator>Hugo -- gohugo.io</generator><atom:link href="https://hdl.github.io/awesome/categories/toolsintermediate-representation/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Calyx</title>
+      <link>https://hdl.github.io/awesome/items/calyx/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      
+      <guid>https://hdl.github.io/awesome/items/calyx/</guid>
+      <description>Calyx is for people who write compilers that generate accelerators. A frontend such as Dahlia produces Calyx code, and the Calyx compiler optimizes it and lowers it to Verilog or CIRCT, which has a Calyx dialect.</description>
+    </item>
+    
+    <item>
+      <title>Circt</title>
+      <link>https://hdl.github.io/awesome/items/circt/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      
+      <guid>https://hdl.github.io/awesome/items/circt/</guid>
+      <description>CIRCT applies MLIR and the LLVM development methodology to hardware design tools. Its firtool turns FIRRTL into Verilog, and Chisel compiles its designs through it. Other tools in the repository include circt-verilog, a Verilog and SystemVerilog frontend, and arcilator, an experimental simulator.</description>
+    </item>
+    
+    <item>
+      <title>EPFL Logic Synthesis Libraries</title>
+      <link>https://hdl.github.io/awesome/items/lstools/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      
+      <guid>https://hdl.github.io/awesome/items/lstools/</guid>
+      <description>The repository is a showcase: it lists the libraries and has small example applications. Among the libraries are mockturtle for logic networks, kitty for truth tables and lorina for parsing. They are header-only. LiveHD is one of the projects that use them.</description>
+    </item>
+    
+    <item>
+      <title>HWToolkit (hwt)</title>
+      <link>https://hdl.github.io/awesome/items/hwtoolkit/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      
+      <guid>https://hdl.github.io/awesome/items/hwtoolkit/</guid>
+      <description>&lt;p&gt;This is a long description&amp;hellip;&lt;/p&gt;</description>
+    </item>
+    
+    <item>
+      <title>Kactus2</title>
+      <link>https://hdl.github.io/awesome/items/kactus2/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      
+      <guid>https://hdl.github.io/awesome/items/kactus2/</guid>
+      <description>&lt;p&gt;This is a long description&amp;hellip;&lt;/p&gt;</description>
+    </item>
+    
+    <item>
+      <title>LiveHD</title>
+      <link>https://hdl.github.io/awesome/items/livehd/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      
+      <guid>https://hdl.github.io/awesome/items/livehd/</guid>
+      <description>LiveHD is a compiler and development flow for Pyrope and Verilog/SystemVerilog. &amp;ldquo;Live&amp;rdquo; stands for the goal of having synthesis and simulation results a few seconds after a small change in the design.
+It has two intermediate representations: LNAST, a language-neutral tree, and LGraph, the graph used for synthesis and simulation. The project calls itself beta, and its API can still change.</description>
+    </item>
+    
+    <item>
+      <title>Low Level Hardware Description (LLHD)</title>
+      <link>https://hdl.github.io/awesome/items/llhd/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      
+      <guid>https://hdl.github.io/awesome/items/llhd/</guid>
+      <description>LLHD is an intermediate representation that sits between the input languages and tools such as simulators and synthesizers. The repository has a Rust library and command line tools; the ideas are described in a paper from 2020.
+The last commit is from March 2022. CIRCT has an LLHD dialect, and the repository gives CIRCT as its homepage.
+References:
+ Circt  </description>
+    </item>
+    
+    <item>
+      <title>SpyDrNet</title>
+      <link>https://hdl.github.io/awesome/items/spydrnet/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      
+      <guid>https://hdl.github.io/awesome/items/spydrnet/</guid>
+      <description>SpyDrNet is a Python package from the BYU Configurable Computing Lab. It reads and writes EDIF and structural Verilog, and netlists can also be created from scratch. It was built to help with FPGA reliability research.</description>
+    </item>
+    
+    <item>
+      <title>Torc</title>
+      <link>https://hdl.github.io/awesome/items/torc/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      
+      <guid>https://hdl.github.io/awesome/items/torc/</guid>
+      <description>&lt;p&gt;This is a long description&amp;hellip;&lt;/p&gt;</description>
+    </item>
+    
+  </channel>
+</rss>
