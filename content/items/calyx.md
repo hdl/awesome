@@ -2,8 +2,8 @@
 title: Calyx
 description: "Intermediate language and infrastructure for Hardware Accelerator Generators"
 links:
-  web: https://capra.cs.cornell.edu/calyx
-  docs: https://capra.cs.cornell.edu/docs/calyx/
+  web: https://calyxir.org/
+  docs: https://docs.calyxir.org/
   gh: calyxir/calyx
 categories: [
   "Tools:Intermediate Representation",
@@ -15,6 +15,6 @@ active:
 talk: 186
 ---
 
-This is a long description...
-<!--more-->
-... about Calyx.
+Calyx is for people who write compilers that generate accelerators. A frontend such as [Dahlia](https://capra.cs.cornell.edu/dahlia/)
+produces Calyx code, and the Calyx compiler optimizes it and lowers it to Verilog or
+[CIRCT]({{< ref "/items/circt" >}} "CIRCT"), which has a Calyx dialect.

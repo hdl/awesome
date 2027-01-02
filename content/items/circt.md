@@ -13,6 +13,6 @@ active:
 talk: 187
 ---
 
-This is a long description...
-<!--more-->
-... about Circt.
+CIRCT applies MLIR and the LLVM development methodology to hardware design tools. Its `firtool` turns FIRRTL into
+Verilog, and [Chisel]({{< ref "/items/chisel" >}} "Chisel") compiles its designs through it. Other tools in the repository include
+`circt-verilog`, a Verilog and SystemVerilog frontend, and `arcilator`, an experimental simulator.

@@ -3,6 +3,7 @@ title: SpyDrNet
 description: "A flexible framework for analyzing and transforming FPGA netlists"
 links:
   gh: byuccl/spydrnet
+  docs: https://byuccl.github.io/spydrnet/
 categories:
   - "Tools:Intermediate Representation"
 licenses:
@@ -12,6 +13,6 @@ active:
 talk: 193
 ---
 
-This is a long description...
-<!--more-->
-... about SpyDrNet.
+SpyDrNet is a Python package from the BYU Configurable Computing Lab. It reads and writes EDIF and structural Verilog,
+and netlists can also be created from scratch. It was built
+to help with FPGA reliability research.
